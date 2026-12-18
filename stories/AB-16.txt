@@ -1,0 +1,5 @@
+AB-16 | University Applicant
+Create an application record
+
+Goal: I can organize my intended university applications
+Acceptance: Required university and program details are saved in a new application record.

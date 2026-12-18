@@ -1,0 +1,5 @@
+AB-03 | Student
+View my profile details
+
+Goal: I can check my personal and academic information
+Acceptance: The profile displays the saved information with an edit option.

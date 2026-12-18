@@ -1,0 +1,5 @@
+AB-06 | Student
+View university and degree program information
+
+Goal: I can understand available study options
+Acceptance: Show university details, degree programs, tuition fees and admission requirements.

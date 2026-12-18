@@ -1,0 +1,5 @@
+AB-25 | Educational Consultant
+Log in to the system
+
+Goal: I can securely access consultation features
+Acceptance: Valid authorized credentials grant access to consultant features.

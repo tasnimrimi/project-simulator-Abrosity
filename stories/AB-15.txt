@@ -1,0 +1,5 @@
+AB-15 | University Applicant
+Log in to my account
+
+Goal: I can access my application information securely
+Acceptance: Valid credentials grant access to my own application records only.

@@ -1,0 +1,5 @@
+AB-23 | University Applicant
+Update application status
+
+Goal: I can record my application progress
+Acceptance: The selected status is saved and displayed for the corresponding application.

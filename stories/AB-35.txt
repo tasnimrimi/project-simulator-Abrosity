@@ -1,0 +1,5 @@
+AB-35 | System Administrator
+Update admission requirements
+
+Goal: Students can prepare according to current requirements
+Acceptance: Updated requirements and official references appear in university details.

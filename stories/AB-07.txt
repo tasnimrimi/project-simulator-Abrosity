@@ -1,0 +1,5 @@
+AB-07 | Student
+Search for universities
+
+Goal: I can find universities that interest me
+Acceptance: Display universities matching the search term; show a message if no results exist.

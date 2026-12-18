@@ -1,0 +1,5 @@
+AB-20 | University Applicant
+Upload application documents
+
+Goal: I can keep my required documents organized
+Acceptance: Accepted files are stored against my application; invalid uploads show an error.

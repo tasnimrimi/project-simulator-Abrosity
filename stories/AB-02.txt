@@ -1,0 +1,5 @@
+AB-02 | Student
+Log in with my credentials
+
+Goal: I can securely access my account
+Acceptance: Valid credentials open the student dashboard; invalid credentials show an error.

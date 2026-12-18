@@ -1,0 +1,5 @@
+AB-37 | System Administrator
+View user accounts
+
+Goal: I can manage registered users
+Acceptance: Display registered accounts and their assigned roles to authorized administrators.

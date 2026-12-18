@@ -1,0 +1,5 @@
+AB-11 | Student
+Save favorite universities
+
+Goal: I can revisit my preferred options
+Acceptance: Selected universities appear in my favorites list and can be removed.

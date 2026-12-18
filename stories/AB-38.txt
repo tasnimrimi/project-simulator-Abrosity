@@ -1,0 +1,5 @@
+AB-38 | System Administrator
+Control user account access
+
+Goal: I can prevent unauthorized use of the system
+Acceptance: Account access changes are saved; restricted users cannot access protected features.

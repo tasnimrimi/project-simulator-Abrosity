@@ -1,0 +1,5 @@
+AB-19 | University Applicant
+View required documents
+
+Goal: I can prepare the necessary documents
+Acceptance: Display the recorded document requirements for the selected application.

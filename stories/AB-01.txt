@@ -1,0 +1,5 @@
+AB-01 | Student
+Create a new student account
+
+Goal: I can enroll myself in the system
+Acceptance: Required registration information is validated; a new account is created and confirmation is shown.

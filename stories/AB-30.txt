@@ -1,0 +1,5 @@
+AB-30 | System Administrator
+View the admin dashboard
+
+Goal: I can access system management functions
+Acceptance: Display options for managing university information and user accounts.

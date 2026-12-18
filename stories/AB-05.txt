@@ -1,0 +1,5 @@
+AB-05 | Student
+View country information
+
+Goal: I can choose a suitable destination
+Acceptance: Show country details including available education, language and lifestyle information.

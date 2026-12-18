@@ -1,0 +1,5 @@
+AB-32 | System Administrator
+View and search university records
+
+Goal: I can locate information that needs maintenance
+Acceptance: Display university records with matching search results and edit options.

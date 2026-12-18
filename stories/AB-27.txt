@@ -1,0 +1,5 @@
+AB-27 | Educational Consultant
+View admission and scholarship requirements
+
+Goal: I can provide relevant guidance
+Acceptance: Display recorded admission requirements, fees and scholarship details.

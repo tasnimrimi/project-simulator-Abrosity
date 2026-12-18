@@ -1,0 +1,5 @@
+AB-29 | System Administrator
+Log in as an administrator
+
+Goal: I can securely manage the system
+Acceptance: Valid administrator credentials open the admin dashboard; other roles are denied access.

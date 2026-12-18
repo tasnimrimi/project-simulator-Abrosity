@@ -1,0 +1,5 @@
+AB-04 | Student
+Update my profile
+
+Goal: My information remains accurate
+Acceptance: Valid changes are saved and the updated profile is displayed.

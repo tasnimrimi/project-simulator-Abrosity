@@ -1,0 +1,5 @@
+AB-26 | Educational Consultant
+Search and compare universities
+
+Goal: I can help students select suitable universities
+Acceptance: Show matching universities and comparison information.

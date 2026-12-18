@@ -1,0 +1,5 @@
+AB-17 | University Applicant
+View my application list
+
+Goal: I can manage all my applications in one place
+Acceptance: Display my saved applications with university, program, deadline and status.

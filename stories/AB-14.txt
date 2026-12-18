@@ -1,0 +1,5 @@
+AB-14 | Student
+Access alumni consultation
+
+Goal: I can learn from previous students’ experiences
+Acceptance: Display available alumni consultation information and an option to request guidance.

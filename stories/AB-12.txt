@@ -1,0 +1,5 @@
+AB-12 | Student
+View visa and admission guidance
+
+Goal: I can prepare for studying abroad
+Acceptance: Display general requirements, official links and a notice that rules may change.

@@ -1,0 +1,5 @@
+AB-31 | System Administrator
+Add university information
+
+Goal: I can expand the available university database
+Acceptance: Required university details are validated and saved; the new university appears in the list.

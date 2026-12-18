@@ -1,0 +1,5 @@
+AB-09 | Student
+Compare universities
+
+Goal: I can choose the most suitable university
+Acceptance: Display selected universities side by side with programs, fees and admission requirements.

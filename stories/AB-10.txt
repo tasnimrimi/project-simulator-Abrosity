@@ -1,0 +1,5 @@
+AB-10 | Student
+View scholarship information
+
+Goal: I can find financial support for my studies
+Acceptance: Display available scholarships and their recorded eligibility information.

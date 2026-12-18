@@ -1,0 +1,5 @@
+AB-24 | University Applicant
+Track application progress
+
+Goal: I can know the current stage of each application
+Acceptance: Show the latest recorded status and associated application details.
